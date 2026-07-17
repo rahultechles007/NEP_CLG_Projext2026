@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carts | Velora</title>
+
+    <!-- Website Icon -->
+    <link rel="icon" href="./images/favicon.png">
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="./output.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="bg-[#F8F5F0]">
+<!-- HEADER SECTION START -->
+<!-- ================= CART HEADER ================= -->
+
+<header class="sticky top-0 z-50 bg-white shadow-sm border-b border-[#E8E1D7]">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+        <div class="h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+
+            <a href="home.html" class="group">
+
+                <h1 class="text-3xl font-bold tracking-wide text-[#6F4E37]">
+
+                    VELORA
+
+                </h1>
+
+                <p class="text-xs uppercase tracking-[4px] text-gray-500">
+
+                    Elegance In Every Tradition
+
+                </p>
+
+            </a>
+
+            <!-- Progress -->
+
+            <div class="hidden md:flex items-center gap-5 text-sm">
+
+                <div class="flex items-center gap-2">
+
+                    <div class="w-8 h-8 rounded-full bg-[#6F4E37] text-white flex items-center justify-center">
+
+                        1
+
+                    </div>
+
+                    <span class="font-semibold text-[#6F4E37]">
+
+                        Shopping Cart
+
+                    </span>
+
+                </div>
+
+                <div class="w-12 h-[2px] bg-gray-300"></div>
+
+                <div class="flex items-center gap-2">
+
+                    <div class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center">
+
+                        2
+
+                    </div>
+
+                    <span class="text-gray-500">
+
+                        Checkout
+
+                    </span>
+
+                </div>
+
+                <div class="w-12 h-[2px] bg-gray-300"></div>
+
+                <div class="flex items-center gap-2">
+
+                    <div class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center">
+
+                        3
+
+                    </div>
+
+                    <span class="text-gray-500">
+
+                        Complete
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- Right Buttons -->
+
+            <div class="flex items-center gap-5">
+
+                <a href="products.html"
+                    class="text-[#6F4E37] hover:text-[#88A97D] transition">
+
+                    <i class="fa-solid fa-arrow-left mr-2"></i>
+
+                    Continue Shopping
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+<!-- HEADER SECTION END  -->
+<!-- ================= BREADCRUMB ================= -->
+
+<section class="bg-white border-b">
+
+    <div class="max-w-7xl mx-auto px-6 py-4">
+
+        <div class="flex items-center gap-2 text-sm text-gray-600">
+
+            <a href="home.html" class="hover:text-[#6F4E37]">
+                Home
+            </a>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <span class="text-[#6F4E37] font-semibold">
+                Shopping Cart
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= BREADCRUMB END  ================= -->
+<!-- ================= CART ================= -->
+
+<section class="py-16">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <h1 class="text-4xl font-bold text-[#4B3621] mb-10">
+
+            Shopping Cart
+
+        </h1>
+
+        <div class="grid lg:grid-cols-3 gap-10">
+
+            <!-- Cart Items -->
+
+            <div class="lg:col-span-2">
+
+                <div
+                    id="cartItems"
+                    class="space-y-6">
+
+                </div>
+
+            </div>
+
+            <!-- Order Summary -->
+
+            <div>
+
+                <div class="bg-white rounded-2xl shadow p-8 sticky top-28">
+
+                    <h2 class="text-2xl font-bold text-[#4B3621]">
+
+                        Order Summary
+
+                    </h2>
+
+                    <div class="space-y-5 mt-8">
+
+                        <div class="flex justify-between">
+
+                            <span>Subtotal</span>
+
+                            <span id="subtotal">
+
+                                ₹0
+
+                            </span>
+
+                        </div>
+
+                        <div class="flex justify-between">
+
+                            <span>Shipping</span>
+
+                            <span>
+
+                                FREE
+
+                            </span>
+
+                        </div>
+
+                        <div class="flex justify-between">
+
+                            <span>Tax</span>
+
+                            <span>
+
+                                ₹0
+
+                            </span>
+
+                        </div>
+
+                        <hr>
+
+                        <div
+                            class="flex justify-between text-xl font-bold">
+
+                            <span>
+
+                                Total
+
+                            </span>
+
+                            <span
+                                id="grandTotal">
+
+                                ₹0
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <button
+                        class="w-full mt-8 bg-[#6F4E37] text-white py-4 rounded-xl hover:bg-[#5A3E2B] transition">
+
+                        Proceed To Checkout
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= CART END  ================= -->
+
+
+<!-- This is the final footer section START -->
+ <!-- ================= CART FOOTER ================= -->
+
+<footer class="bg-[#4B3621] text-white mt-24">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+        <div class="py-16">
+
+            <!-- Top -->
+
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <!-- Secure -->
+
+                <div class="flex gap-4">
+
+                    <i class="fa-solid fa-shield-halved text-3xl text-[#DDE5D0]"></i>
+
+                    <div>
+
+                        <h3 class="font-semibold text-lg">
+
+                            Secure Payments
+
+                        </h3>
+
+                        <p class="text-gray-300 mt-2">
+
+                            100% secure payment with trusted gateways.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Shipping -->
+
+                <div class="flex gap-4">
+
+                    <i class="fa-solid fa-truck-fast text-3xl text-[#DDE5D0]"></i>
+
+                    <div>
+
+                        <h3 class="font-semibold text-lg">
+
+                            Free Shipping
+
+                        </h3>
+
+                        <p class="text-gray-300 mt-2">
+
+                            Free delivery on orders above ₹999.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Support -->
+
+                <div class="flex gap-4">
+
+                    <i class="fa-solid fa-headset text-3xl text-[#DDE5D0]"></i>
+
+                    <div>
+
+                        <h3 class="font-semibold text-lg">
+
+                            24×7 Support
+
+                        </h3>
+
+                        <p class="text-gray-300 mt-2">
+
+                            Our support team is always ready to help.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Divider -->
+
+            <div class="border-t border-[#6F4E37] my-10"></div>
+
+            <!-- Bottom -->
+
+            <div class="flex flex-col lg:flex-row justify-between items-center gap-5">
+
+                <p class="text-gray-300 text-center">
+
+                    © 2026 Velora. All Rights Reserved.
+
+                </p>
+
+                <div class="flex gap-8 text-sm">
+
+                    <a href="#" class="hover:text-[#DDE5D0] transition">
+
+                        Privacy Policy
+
+                    </a>
+
+                    <a href="#" class="hover:text-[#DDE5D0] transition">
+
+                        Terms & Conditions
+
+                    </a>
+
+                    <a href="#" class="hover:text-[#DDE5D0] transition">
+
+                        Return Policy
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+<!-- This is the final footer section END -->
+
+    <!-- Footer -->
+
+ <script src="./js/data.js"></script>
+<script src="./js/cart.js"></script>
+
+</body>
+
+</html>

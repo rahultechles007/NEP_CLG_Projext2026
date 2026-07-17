@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="output.css">
+    <title>Login | Modern Fashion Store</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Website Icon -->
+    <link rel="icon" href="./images/favicon.ico">
+
+</head>
+
+<body class="bg-gray-100">
+
+    <section class="min-h-screen flex justify-center items-center px-4">
+
+        <div class="bg-white w-full max-w-md rounded-xl shadow-lg p-8">
+
+            <!-- Heading -->
+
+            <div class="text-center mb-8">
+
+                <h1 class="text-3xl font-bold text-gray-800">
+                    Welcome Back
+                </h1>
+
+                <p class="text-gray-500 mt-2">
+                    Login to continue shopping
+                </p>
+
+            </div>
+
+            <!-- Login Form -->
+
+            <form id="loginForm">
+
+                <!-- Email -->
+
+                <div class="mb-5">
+
+                    <label class="block mb-2 font-medium">
+
+                        Email Address
+
+                    </label>
+
+                    <div class="relative">
+
+                        <i class="fa-solid fa-envelope absolute left-3 top-4 text-gray-400"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            class="w-full border rounded-lg py-3 pl-10 pr-4 outline-none focus:border-black">
+
+                    </div>
+
+                </div>
+
+                <!-- Password -->
+
+                <div class="mb-5">
+
+                    <label class="block mb-2 font-medium">
+
+                        Password
+
+                    </label>
+
+                    <div class="relative">
+
+                        <i class="fa-solid fa-lock absolute left-3 top-4 text-gray-400"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            class="w-full border rounded-lg py-3 pl-10 pr-12 outline-none focus:border-black">
+
+                        <i
+                            class="fa-solid fa-eye absolute right-4 top-4 cursor-pointer text-gray-500"
+                            id="togglePassword"></i>
+
+                    </div>
+
+                </div>
+
+                <!-- Remember -->
+
+                <div class="flex justify-between items-center mb-6">
+
+                    <label class="flex items-center gap-2">
+
+                        <input type="checkbox">
+
+                        <span>Remember Me</span>
+
+                    </label>
+
+                    <a
+                        href="forgot-password.html"
+                        class="text-blue-600 hover:underline">
+
+                        Forgot Password?
+
+                    </a>
+
+                </div>
+
+                <!-- Button -->
+
+                <button
+                    type="submit"
+                    class="w-full bg-black text-white py-3 rounded-lg hover:bg-gray-800 duration-300">
+
+                    Login
+
+                </button>
+
+            </form>
+
+            <!-- Register -->
+
+            <p class="text-center mt-6">
+
+                Don't have an account?
+
+                <a
+                    href="register.html"
+                    class="text-blue-600 font-semibold">
+
+                    Register
+
+                </a>
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <script src="./js/auth.js"></script>
+
+</body>
+
+</html>

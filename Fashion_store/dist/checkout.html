@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Velora</title>
+
+    <link rel="icon" href="./images/favicon.png">
+
+    <link rel="stylesheet" href="./output.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="bg-[#F8F5F0]">
+    <!-- HEADER SECTION START -->
+<!-- ================= CART HEADER ================= -->
+
+<header class="sticky top-0 z-50 bg-white shadow-sm border-b border-[#E8E1D7]">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+        <div class="h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+
+            <a href="home.html" class="group">
+
+                <h1 class="text-3xl font-bold tracking-wide text-[#6F4E37]">
+
+                    VELORA
+
+                </h1>
+
+                <p class="text-xs uppercase tracking-[4px] text-gray-500">
+
+                    Elegance In Every Tradition
+
+                </p>
+
+            </a>
+
+            <!-- Progress -->
+
+            <div class="hidden md:flex items-center gap-5 text-sm">
+
+                <div class="flex items-center gap-2">
+
+                    <div class="w-8 h-8 rounded-full bg-[#6F4E37] text-white flex items-center justify-center">
+
+                        1
+
+                    </div>
+
+                    <span class="font-semibold text-[#6F4E37]">
+
+                        Shopping Cart
+
+                    </span>
+
+                </div>
+
+                <div class="w-12 h-[2px] bg-gray-300"></div>
+
+                <div class="flex items-center gap-2">
+
+                    <div class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center">
+
+                        2
+
+                    </div>
+
+                    <span class="text-gray-500">
+
+                        Checkout
+
+                    </span>
+
+                </div>
+
+                <div class="w-12 h-[2px] bg-gray-300"></div>
+
+                <div class="flex items-center gap-2">
+
+                    <div class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center">
+
+                        3
+
+                    </div>
+
+                    <span class="text-gray-500">
+
+                        Complete
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- Right Buttons -->
+
+            <div class="flex items-center gap-5">
+
+                <a href="products.html"
+                    class="text-[#6F4E37] hover:text-[#88A97D] transition">
+
+                    <i class="fa-solid fa-arrow-left mr-2"></i>
+
+                    Continue Shopping
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+<!-- HEADER SECTION END  -->
+
+<!--  Breadcrumb start -->
+
+<section class="bg-white border-b">
+
+<div class="max-w-7xl mx-auto px-6 py-4">
+
+<div class="flex items-center gap-2 text-sm text-gray-600">
+
+<a href="home.html">
+
+Home
+
+</a>
+
+<i class="fa-solid fa-angle-right"></i>
+
+<a href="cart.html">
+
+Cart
+
+</a>
+
+<i class="fa-solid fa-angle-right"></i>
+
+<span class="text-[#6F4E37] font-semibold">
+
+Checkout
+
+</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!--  Breadcrumb end  -->
+
+<!--============main checkout section.START===========-->
+<section class="py-16">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<h1 class="text-4xl font-bold text-[#4B3621] mb-10">
+
+Checkout
+
+</h1>
+
+<div class="grid lg:grid-cols-3 gap-10">
+
+<!-- Left Side -->
+
+<div class="lg:col-span-2">
+
+    <div class="bg-white rounded-2xl shadow p-8">
+
+        <h2 class="text-2xl font-bold text-[#4B3621] mb-8">
+
+            Billing Details
+
+        </h2>
+
+        <form id="checkoutForm" class="space-y-6">
+
+            <!-- First & Last Name -->
+
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <div>
+
+                    <label class="block mb-2 font-medium">
+                        First Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="firstName"
+                        required
+                        class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:border-[#6F4E37]">
+
+                </div>
+
+                <div>
+
+                    <label class="block mb-2 font-medium">
+                        Last Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="lastName"
+                        required
+                        class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:border-[#6F4E37]">
+
+                </div>
+
+            </div>
+
+            <!-- Email & Phone -->
+
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <div>
+
+                    <label class="block mb-2 font-medium">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        required
+                        class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:border-[#6F4E37]">
+
+                </div>
+
+                <div>
+
+                    <label class="block mb-2 font-medium">
+                        Phone
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        required
+                        class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:border-[#6F4E37]">
+
+                </div>
+
+            </div>
+
+            <!-- Address -->
+
+            <div>
+
+                <label class="block mb-2 font-medium">
+                    Address
+                </label>
+
+                <textarea
+                    id="address"
+                    rows="4"
+                    required
+                    class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:border-[#6F4E37]"></textarea>
+
+            </div>
+
+            <!-- City State Pincode -->
+
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <div>
+
+                    <label class="block mb-2 font-medium">
+                        City
+                    </label>
+
+                    <input
+                        type="text"
+                        id="city"
+                        required
+                        class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:border-[#6F4E37]">
+
+                </div>
+
+                <div>
+
+                    <label class="block mb-2 font-medium">
+                        State
+                    </label>
+
+                    <input
+                        type="text"
+                        id="state"
+                        required
+                        class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:border-[#6F4E37]">
+
+                </div>
+
+                <div>
+
+                    <label class="block mb-2 font-medium">
+                        Pincode
+                    </label>
+
+                    <input
+                        type="text"
+                        id="pincode"
+                        required
+                        class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:border-[#6F4E37]">
+
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- Billing Details -->
+
+<div class="bg-white rounded-2xl shadow p-8">
+
+    <h2 class="text-2xl font-bold text-[#4B3621] mb-8">
+        Billing Details
+    </h2>
+
+    <form id="checkoutForm" class="space-y-6">
+
+        <!-- Name -->
+
+        <div>
+            <label class="block mb-2 font-medium">
+                Full Name
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                class="w-full border rounded-lg px-4 py-3 focus:border-[#6F4E37] outline-none"
+                required>
+        </div>
+
+        <!-- Email -->
+
+        <div>
+            <label class="block mb-2 font-medium">
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                class="w-full border rounded-lg px-4 py-3 focus:border-[#6F4E37] outline-none"
+                required>
+        </div>
+
+        <!-- Phone -->
+
+        <div>
+            <label class="block mb-2 font-medium">
+                Phone Number
+            </label>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your phone number"
+                class="w-full border rounded-lg px-4 py-3 focus:border-[#6F4E37] outline-none"
+                required>
+        </div>
+
+        <!-- Address -->
+
+        <div>
+            <label class="block mb-2 font-medium">
+                Address
+            </label>
+
+            <textarea
+                id="address"
+                rows="4"
+                placeholder="Enter your address"
+                class="w-full border rounded-lg px-4 py-3 focus:border-[#6F4E37] outline-none"
+                required></textarea>
+        </div>
+
+        <!-- City + Pincode -->
+
+        <div class="grid md:grid-cols-2 gap-6">
+
+            <div>
+
+                <label class="block mb-2 font-medium">
+                    City
+                </label>
+
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="City"
+                    class="w-full border rounded-lg px-4 py-3 focus:border-[#6F4E37] outline-none"
+                    required>
+
+            </div>
+
+            <div>
+
+                <label class="block mb-2 font-medium">
+                    Pincode
+                </label>
+
+                <input
+                    type="text"
+                    id="pincode"
+                    placeholder="Pincode"
+                    class="w-full border rounded-lg px-4 py-3 focus:border-[#6F4E37] outline-none"
+                    required>
+
+            </div>
+
+        </div>
+
+        <!-- Payment -->
+
+        <div>
+
+            <label class="block mb-3 font-medium">
+                Payment Method
+            </label>
+
+            <div class="space-y-3">
+
+                <label class="flex items-center gap-3">
+                    <input type="radio" name="payment" value="COD" checked>
+                    Cash on Delivery
+                </label>
+
+                <label class="flex items-center gap-3">
+                    <input type="radio" name="payment" value="UPI">
+                    UPI Payment
+                </label>
+
+                <label class="flex items-center gap-3">
+                    <input type="radio" name="payment" value="Card">
+                    Credit / Debit Card
+                </label>
+
+            </div>
+
+        </div>
+
+    </form>
+
+</div>
+
+<!-- Right Side -->
+<div>
+
+    <div class="bg-white rounded-2xl shadow p-8 sticky top-28">
+
+        <h2 class="text-2xl font-bold text-[#4B3621] mb-8">
+
+            Order Summary
+
+        </h2>
+
+        <!-- Products -->
+
+        <div id="checkoutItems" class="space-y-4">
+
+            <!-- Products will come from checkout.js -->
+
+        </div>
+
+        <hr class="my-6">
+
+        <!-- Price Details -->
+
+        <div class="space-y-4">
+
+            <div class="flex justify-between">
+
+                <span>Subtotal</span>
+
+                <span id="checkoutSubtotal">
+
+                    ₹0
+
+                </span>
+
+            </div>
+
+            <div class="flex justify-between">
+
+                <span>Shipping</span>
+
+                <span>
+
+                    FREE
+
+                </span>
+
+            </div>
+
+            <div class="flex justify-between">
+
+                <span>Tax</span>
+
+                <span>
+
+                    ₹0
+
+                </span>
+
+            </div>
+
+            <hr>
+
+            <div class="flex justify-between text-xl font-bold">
+
+                <span>
+
+                    Total
+
+                </span>
+
+                <span id="checkoutTotal">
+
+                    ₹0
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- Payment Method -->
+
+        <div class="mt-8">
+
+            <h3 class="font-semibold text-lg mb-4">
+
+                Payment Method
+
+            </h3>
+
+            <div class="space-y-3">
+
+                <label class="flex items-center gap-3">
+
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="COD"
+                        checked>
+
+                    Cash on Delivery
+
+                </label>
+
+                <label class="flex items-center gap-3">
+
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="UPI">
+
+                    UPI
+
+                </label>
+
+                <label class="flex items-center gap-3">
+
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="Card">
+
+                    Credit / Debit Card
+
+                </label>
+
+            </div>
+
+        </div>
+
+        <!-- Place Order -->
+
+        <button
+            id="placeOrderBtn"
+            class="w-full mt-8 bg-[#6F4E37] text-white py-4 rounded-xl hover:bg-[#5A3E2B] transition">
+
+            Place Order
+
+        </button>
+
+    </div>
+
+</div>
+<div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--============main checkout section.end ===========-->
+
+
+ <!-- Footer -->
+    <footer class="bg-[#4B3621] text-white mt-20">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 xl:px-12">
+
+        <!-- Top Footer -->
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 py-16">
+
+            <!-- ================= Column 1 ================= -->
+
+            <div>
+
+                <!-- Logo -->
+
+                <div class="flex items-center gap-3">
+
+                    <div
+                        class="w-12 h-12 rounded-full bg-[#DDE5D0] flex items-center justify-center">
+
+                        <i class="fa-solid fa-shirt text-2xl text-[#6F4E37]"></i>
+
+                    </div>
+
+                    <h2 class="text-3xl font-bold">
+
+                        Velora
+
+                    </h2>
+
+                </div>
+
+                <p class="mt-6 text-gray-300 leading-8">
+
+                    Velora brings timeless elegance through beautifully
+                    crafted traditional wear for women, men, kids, and
+                    accessories. Celebrate every occasion with style.
+
+                </p>
+
+                <!-- Social Icons -->
+
+                <div class="flex gap-4 mt-8">
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-[#6F4E37] hover:bg-[#DDE5D0] hover:text-[#4B3621] flex items-center justify-center transition">
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-[#6F4E37] hover:bg-[#DDE5D0] hover:text-[#4B3621] flex items-center justify-center transition">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-[#6F4E37] hover:bg-[#DDE5D0] hover:text-[#4B3621] flex items-center justify-center transition">
+
+                        <i class="fa-brands fa-x-twitter"></i>
+
+                    </a>
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-[#6F4E37] hover:bg-[#DDE5D0] hover:text-[#4B3621] flex items-center justify-center transition">
+
+                        <i class="fa-brands fa-youtube"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ================= Column 2 ================= -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold mb-6">
+
+                    Quick Links
+
+                </h3>
+
+                <ul class="space-y-4">
+
+                    <li><a href="home.html" class="text-gray-300 hover:text-[#DDE5D0] transition">Home</a></li>
+
+                    <li><a href="products.html" class="text-gray-300 hover:text-[#DDE5D0] transition">Products</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Categories</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Wishlist</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Contact Us</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- ================= Column 3 ================= -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold mb-6">
+
+                    Customer Service
+
+                </h3>
+
+                <ul class="space-y-4">
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">My Account</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Track Order</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Shipping Policy</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Return Policy</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Privacy Policy</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- ================= Column 4 ================= -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold mb-6">
+
+                    Contact Information
+
+                </h3>
+
+                <div class="space-y-5">
+
+                    <div class="flex items-start gap-4">
+
+                        <i class="fa-solid fa-location-dot mt-1 text-[#DDE5D0]"></i>
+
+                        <p class="text-gray-300">
+
+                            Bhubaneswar, Odisha, India
+
+                        </p>
+
+                    </div>
+
+                    <div class="flex items-center gap-4">
+
+                        <i class="fa-solid fa-phone text-[#DDE5D0]"></i>
+
+                        <p class="text-gray-300">
+
+                            +91 98765 43210
+
+                        </p>
+
+                    </div>
+
+                    <div class="flex items-center gap-4">
+
+                        <i class="fa-solid fa-envelope text-[#DDE5D0]"></i>
+
+                        <p class="text-gray-300">
+
+                            support@velora.com
+
+                        </p>
+
+                    </div>
+
+                    <div class="flex items-center gap-4">
+
+                        <i class="fa-solid fa-clock text-[#DDE5D0]"></i>
+
+                        <p class="text-gray-300">
+
+                            Mon - Sat : 9:00 AM - 7:00 PM
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+
+        <div class="border-t border-[#6F4E37]"></div>
+
+        <!-- Bottom Footer -->
+
+        <div class="py-6 flex flex-col md:flex-row justify-between items-center gap-4">
+
+            <p class="text-gray-400 text-center">
+
+                © 2026 Velora. All Rights Reserved.
+
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-6">
+
+                <a href="#" class="text-gray-400 hover:text-white transition">
+
+                    Privacy Policy
+
+                </a>
+
+                <a href="#" class="text-gray-400 hover:text-white transition">
+
+                    Terms & Conditions
+
+                </a>
+
+                <a href="#" class="text-gray-400 hover:text-white transition">
+
+                    Cookies
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<script src="./js/data.js"></script>
+
+<script src="./js/checkout.js"></script>
+
+</body>
+
+</html>

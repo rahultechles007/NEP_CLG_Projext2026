@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products | Velora</title>
+
+    <!-- Website Icon -->
+    <link rel="icon" href="./images/favicon.png">
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="./output.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="bg-[#F8F5F0]">
+
+    <!-- Navbar Start  -->
+
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+
+    <!-- Top Header -->
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+
+        <!-- Logo -->
+        <a href="home.html" class="text-center mb-16 lg:mb-20">
+          <h1 class="text-4xl font-bold tracking-wide text-[#6F4E37]">
+            VELORA
+          </h1>
+          <p class="text-sm text-gray-500 tracking-[3px] uppercase">
+            Elegance in Every Tradition
+          </p>
+        </a>
+
+        <!-- Icons -->
+        <div class="flex items-center gap-8 text-xl">
+          <a href="wishlists.html" class="hover:text-[#88A97D] duration-300">
+            <i class="fa-regular fa-heart"></i>
+       <a href="cart.html" class="relative hover:text-[#88A97D] duration-300">
+
+    <i class="fa-solid fa-cart-shopping text-2xl"></i>
+
+    <span
+        id="cartCount"
+        class="absolute -top-2 -right-3 bg-red-500 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">
+
+        0
+
+    </span>
+
+</a>
+          <button class="hover:text-[#88A97D] duration-300">
+            <i class="fa-regular fa-user"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="border-t border-[#EFE7DD]">
+      <div class="max-w-7xl mx-auto px-6 py-4">
+        <div class="flex flex-col lg:flex-row justify-between items-center gap-5">
+
+          <!-- Navigation -->
+          <ul class="flex flex-wrap justify-center gap-8 font-medium">
+            <li>
+              <a href="home.html"
+                class="relative hover:text-[#6F4E37] duration-300 after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 hover:after:w-full after:bg-[#6F4E37] after:duration-300">
+                Home
+              </a>
+            </li>
+            <li>
+              <a href="products.html"
+                class="relative hover:text-[#6F4E37] duration-300 after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 hover:after:w-full after:bg-[#6F4E37] after:duration-300">
+                Collections
+              </a>
+            </li>
+            <li>
+              <a href="#"
+                class="relative hover:text-[#6F4E37] duration-300 after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 hover:after:w-full after:bg-[#6F4E37] after:duration-300">
+                New Arrivals
+              </a>
+            </li>
+            <li>
+              <a href="#"
+                class="relative hover:text-[#6F4E37] duration-300 after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 hover:after:w-full after:bg-[#6F4E37] after:duration-300">
+                About Us
+              </a>
+            </li>
+            <li>
+              <a href="#"
+                class="relative hover:text-[#6F4E37] duration-300 after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 hover:after:w-full after:bg-[#6F4E37] after:duration-300">
+                Contact
+              </a>
+            </li>
+          </ul>
+
+          <!-- Search -->
+          <div class="relative w-full lg:w-80">
+            <input
+              type="text"
+               id="searchInput" 
+              placeholder="Search traditional wear..."
+              class="w-full rounded-full border border-[#DDD4C8] py-3 pl-5 pr-12 outline-none focus:border-[#6F4E37]">
+            <button
+              class="absolute right-1 top-1 h-10 w-10 rounded-full bg-[#6F4E37] text-white hover:bg-[#5A3E2B] duration-300">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+  </header>  <br>
+    <!-- Navbar end -->
+<!-- ====================================================== -->
+<!--              CATEGORY FILTER SECTION                   -->
+<!-- ====================================================== -->
+
+<section class="bg-white border-y border-gray-200">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 xl:px-12">
+
+        <div class="py-5">
+
+            <div class="flex flex-wrap items-center justify-between gap-5">
+
+                <!-- Category Buttons -->
+
+                <div class="flex flex-wrap gap-3">
+
+                    <button
+                         data-category="All" class="category-btn active px-6 py-2.5 rounded-full bg-[#6F4E37] text-white font-medium transition duration-300">
+                        All
+                    </button>
+
+                    <button
+                         data-category="Women" class="category-btn active px-6 py-2.5 rounded-full border border-[#6F4E37] text-[#6F4E37] hover:bg-[#6F4E37] hover:text-white transition duration-300">
+                        Women
+                    </button>
+
+                    <button
+                         data-category="Men" class="category-btn active px-6 py-2.5 rounded-full border border-[#6F4E37] text-[#6F4E37] hover:bg-[#6F4E37] hover:text-white transition duration-300">
+                        Men
+                    </button>
+
+                    <button
+                         data-category="Kids" class="category-btn active px-6 py-2.5 rounded-full border border-[#6F4E37] text-[#6F4E37] hover:bg-[#6F4E37] hover:text-white transition duration-300">
+                        Kids
+                    </button>
+
+                    <button
+                         data-category="Accessories" class="category-btn active px-6 py-2.5 rounded-full border border-[#6F4E37] text-[#6F4E37] hover:bg-[#6F4E37] hover:text-white transition duration-300">
+                        Accessories
+                    </button>
+
+                </div>
+
+                <!-- Sort -->
+
+                <div class="flex items-center gap-3">
+
+                    <label class="text-gray-600 font-medium">
+
+                        Sort By
+
+                    </label>
+
+                    <select
+    id="sortProducts"
+    class="px-5 py-2.5 rounded-full border border-gray-300 outline-none focus:border-[#6F4E37]">
+
+    <option value="default">Sort By</option>
+/// this changes happan for sort 
+    <option value="latest">Latest</option>
+
+    <option value="low-high">Price : Low to High</option>
+
+    <option value="high-low">Price : High to Low</option>
+
+    <option value="rating">Highest Rating</option>
+
+</select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--               FILTER & SORT SECTION  ENd                -->
+
+    <!-- Product Banner -->
+
+    <!-- Product Toolbar -->
+
+    <!-- Product Section start  -->
+     <!-- ====================================================== -->
+<!--                  PRODUCTS SECTION                      -->
+<!-- ====================================================== -->
+
+<section class="py-16 md:py-20 lg:py-24">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 xl:px-12">
+
+        <!-- Top Bar -->
+
+        <div class="flex flex-col sm:flex-row justify-between items-center gap-4 mb-10">
+
+            <div>
+
+                <h2 class="text-3xl font-bold text-[#4B3621]">
+
+                    Our Products
+
+                </h2>
+
+                <p class="text-gray-600 mt-2">
+
+                    Showing <span id="productCount">12</span> Products
+
+                </p>
+
+            </div>
+
+            <button
+                class="border border-[#6F4E37] text-[#6F4E37] px-6 py-3 rounded-lg hover:bg-[#6F4E37] hover:text-white transition">
+
+                <i class="fa-solid fa-sliders mr-2"></i>
+
+                Filters
+
+            </button>
+
+        </div>
+
+        <!-- Product Grid -->
+
+        <div id="productsContainer"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+
+            <!-- Product Cards Here -->
+
+        </div>
+
+    </div>
+
+</section>
+    <!-- Product Section end  -->
+
+    <!-- Pagination START -->
+
+    <!-- ====================================================== -->
+<!--                 PAGINATION SECTION                     -->
+<!-- ====================================================== -->
+
+<section class="pb-16 md:pb-20 lg:pb-24">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 xl:px-12">
+
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+
+            <!-- Results -->
+
+            <div>
+
+                <p class="text-gray-600">
+
+                    Showing
+                    <span class="font-semibold text-[#4B3621]">1 - 12</span>
+                    of
+                    <span class="font-semibold text-[#4B3621]">48</span>
+                    Products
+
+                </p>
+
+            </div>
+
+            <!-- Pagination Buttons -->
+
+            <div class="flex items-center gap-2">
+
+                <!-- Previous -->
+
+                <button
+                    class="w-11 h-11 rounded-xl border border-gray-300 flex items-center justify-center hover:bg-[#6F4E37] hover:text-white transition duration-300">
+
+                    <i class="fa-solid fa-angle-left"></i>
+
+                </button>
+
+                <!-- Page 1 -->
+
+                <button
+                    class="w-11 h-11 rounded-xl bg-[#6F4E37] text-white font-semibold">
+
+                    1
+
+                </button>
+
+                <!-- Page 2 -->
+
+                <button
+                    class="w-11 h-11 rounded-xl border border-gray-300 hover:bg-[#DDE5D0] transition duration-300">
+
+                    2
+
+                </button>
+
+                <!-- Page 3 -->
+
+                <button
+                    class="w-11 h-11 rounded-xl border border-gray-300 hover:bg-[#DDE5D0] transition duration-300">
+
+                    3
+
+                </button>
+
+                <!-- Dots -->
+
+                <span class="px-2 text-gray-500">
+
+                    ...
+
+                </span>
+
+                <!-- Page 4 -->
+
+                <button
+                    class="w-11 h-11 rounded-xl border border-gray-300 hover:bg-[#DDE5D0] transition duration-300">
+
+                    4
+
+                </button>
+
+                <!-- Next -->
+
+                <button
+                    class="w-11 h-11 rounded-xl border border-gray-300 flex items-center justify-center hover:bg-[#6F4E37] hover:text-white transition duration-300">
+
+                    <i class="fa-solid fa-angle-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Pagination  END -->
+
+    <!-- Newsletter -->
+     <!--                 NEWSLETTER SECTION      Start               -->
+
+
+<section class="py-24 lg:py-28 bg-[#F8F5F0]">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
+
+        <!-- Newsletter Card -->
+
+        <div class="max-w-5xl mx-auto bg-[#DDE5D0] rounded-3xl shadow-xl overflow-hidden">
+
+            <div class="px-8 py-14 md:px-16 md:py-16 text-center">
+
+                <!-- Small Heading -->
+
+                <span class="uppercase tracking-[4px] text-[#6F4E37] font-semibold">
+
+                    Stay Connected
+
+                </span>
+
+                <!-- Main Heading -->
+
+                <h2 class="mt-4 text-3xl md:text-4xl lg:text-5xl font-bold text-[#4B3621]">
+
+                    Join the Velora Family
+
+                </h2>
+
+                <!-- Description -->
+
+                <p class="mt-6 max-w-2xl mx-auto text-gray-700 leading-8">
+
+                    Subscribe to receive exclusive festive offers,
+                    new arrivals, style inspiration, and special discounts
+                    directly in your inbox.
+
+                </p>
+
+                <!-- Form -->
+
+                <form class="mt-10">
+
+                    <div class="flex flex-col md:flex-row gap-4 max-w-3xl mx-auto">
+
+                        <!-- Email -->
+
+                        <input
+                            type="email"
+                            placeholder="Enter your email address"
+                            class="flex-1 px-6 py-4 rounded-xl border border-gray-300 focus:border-[#6F4E37] focus:ring-2 focus:ring-[#6F4E37]/20 outline-none">
+
+                        <!-- Button -->
+
+                        <button
+                            class="bg-[#6F4E37] hover:bg-[#5A3E2B] text-white px-8 py-4 rounded-xl transition duration-300">
+
+                            Subscribe
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--                 NEWSLETTER SECTION   End section               -->
+<!-- ====================================================== -->
+<!--                     FOOTER SECTION                     -->
+<!-- ====================================================== -->
+
+<!-- ====================================================== -->
+<!--                    FOOTER SECTION                      -->
+<!-- ====================================================== -->
+
+<footer class="bg-[#4B3621] text-white mt-20">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 xl:px-12">
+
+        <!-- Top Footer -->
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 py-16">
+
+            <!-- ================= Column 1 ================= -->
+
+            <div>
+
+                <!-- Logo -->
+
+                <div class="flex items-center gap-3">
+
+                    <div
+                        class="w-12 h-12 rounded-full bg-[#DDE5D0] flex items-center justify-center">
+
+                        <i class="fa-solid fa-shirt text-2xl text-[#6F4E37]"></i>
+
+                    </div>
+
+                    <h2 class="text-3xl font-bold">
+
+                        Velora
+
+                    </h2>
+
+                </div>
+
+                <p class="mt-6 text-gray-300 leading-8">
+
+                    Velora brings timeless elegance through beautifully
+                    crafted traditional wear for women, men, kids, and
+                    accessories. Celebrate every occasion with style.
+
+                </p>
+
+                <!-- Social Icons -->
+
+                <div class="flex gap-4 mt-8">
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-[#6F4E37] hover:bg-[#DDE5D0] hover:text-[#4B3621] flex items-center justify-center transition">
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-[#6F4E37] hover:bg-[#DDE5D0] hover:text-[#4B3621] flex items-center justify-center transition">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-[#6F4E37] hover:bg-[#DDE5D0] hover:text-[#4B3621] flex items-center justify-center transition">
+
+                        <i class="fa-brands fa-x-twitter"></i>
+
+                    </a>
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-[#6F4E37] hover:bg-[#DDE5D0] hover:text-[#4B3621] flex items-center justify-center transition">
+
+                        <i class="fa-brands fa-youtube"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ================= Column 2 ================= -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold mb-6">
+
+                    Quick Links
+
+                </h3>
+
+                <ul class="space-y-4">
+
+                    <li><a href="home.html" class="text-gray-300 hover:text-[#DDE5D0] transition">Home</a></li>
+
+                    <li><a href="products.html" class="text-gray-300 hover:text-[#DDE5D0] transition">Products</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Categories</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Wishlist</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Contact Us</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- ================= Column 3 ================= -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold mb-6">
+
+                    Customer Service
+
+                </h3>
+
+                <ul class="space-y-4">
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">My Account</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Track Order</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Shipping Policy</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Return Policy</a></li>
+
+                    <li><a href="#" class="text-gray-300 hover:text-[#DDE5D0] transition">Privacy Policy</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- ================= Column 4 ================= -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold mb-6">
+
+                    Contact Information
+
+                </h3>
+
+                <div class="space-y-5">
+
+                    <div class="flex items-start gap-4">
+
+                        <i class="fa-solid fa-location-dot mt-1 text-[#DDE5D0]"></i>
+
+                        <p class="text-gray-300">
+
+                            Bhubaneswar, Odisha, India
+
+                        </p>
+
+                    </div>
+
+                    <div class="flex items-center gap-4">
+
+                        <i class="fa-solid fa-phone text-[#DDE5D0]"></i>
+
+                        <p class="text-gray-300">
+
+                            +91 98765 43210
+
+                        </p>
+
+                    </div>
+
+                    <div class="flex items-center gap-4">
+
+                        <i class="fa-solid fa-envelope text-[#DDE5D0]"></i>
+
+                        <p class="text-gray-300">
+
+                            support@velora.com
+
+                        </p>
+
+                    </div>
+
+                    <div class="flex items-center gap-4">
+
+                        <i class="fa-solid fa-clock text-[#DDE5D0]"></i>
+
+                        <p class="text-gray-300">
+
+                            Mon - Sat : 9:00 AM - 7:00 PM
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+
+        <div class="border-t border-[#6F4E37]"></div>
+
+        <!-- Bottom Footer -->
+
+        <div class="py-6 flex flex-col md:flex-row justify-between items-center gap-4">
+
+            <p class="text-gray-400 text-center">
+
+                © 2026 Velora. All Rights Reserved.
+
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-6">
+
+                <a href="#" class="text-gray-400 hover:text-white transition">
+
+                    Privacy Policy
+
+                </a>
+
+                <a href="#" class="text-gray-400 hover:text-white transition">
+
+                    Terms & Conditions
+
+                </a>
+
+                <a href="#" class="text-gray-400 hover:text-white transition">
+
+                    Cookies
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- This is the final footer section -->
+
+    <!-- Footer -->
+
+   <script src="./js/data.js"></script>
+<script src="./js/products.js"></script>
+
+</body>
+
+</html>
